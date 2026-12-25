@@ -1,0 +1,28 @@
+name: Generate content
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "17 3 * * 1"
+
+# concurrency:
+#   group: gitstats-${{ github.ref }}
+#   cancel-in-progress: true
+
+jobs:
+  languages:
+    runs-on: ubuntu-latest
+    # timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Generate language stats
+        uses: One-Simon/GitStats@8ea8ef0486e3bb957c184464b9ecc2aab93e82a9
+        with:
+          token: ${{ github.token }}
+          # username: ${{ github.actor }}
+          max-languages: 15
+          
+          
