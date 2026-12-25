@@ -1,10 +1,12 @@
 
 
 
-<p align="center">
-  <img src="./profile/stats.svg" height=200 />
-  <img src="./profile/top-langs.svg" height=200 />
-</p>
+<!-- gitstats:config
+style: normal
+timeframe: all-time
+gitstats:config -->
 
-
-
+<div align="center">
+<!-- gitstats:display -->
+<!-- gitstats:display -->
+</div>
